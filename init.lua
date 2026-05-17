@@ -41,6 +41,9 @@ require 'autocompletion'
 -- gitsigns
 vim.pack.add({ 'https://github.com/lewis6991/gitsigns.nvim' })
 
+-- blankline
+vim.pack.add({ 'https://github.com/lukas-reineke/indent-blankline.nvim' })
+require('ibl').setup()
+
 -- theme
-vim.pack.add { { src = "https://github.com/catppuccin/nvim", name = "catppuccin" } }
-vim.cmd.colorscheme "catppuccin-mocha"
+require('theme')
