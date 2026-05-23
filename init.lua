@@ -33,7 +33,7 @@ vim.pack.add({
 require("lualine").setup{}
 
 -- lsp
-require 'lsp'
+--require 'lsp'
 
 -- autocompletion
 require 'autocompletion'

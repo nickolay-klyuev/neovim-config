@@ -1,4 +1,4 @@
--- get from neovim kickstart https://github.com/nvim-lua/kickstart.nvim
+  -- get from neovim kickstart https://github.com/nvim-lua/kickstart.nvim
 
   -- [[ LSP Configuration ]]
   -- Brief aside: **What is LSP?**
@@ -95,7 +95,8 @@
       --
       -- This may be unwanted, since they displace some of your code
       if client and client:supports_method('textDocument/inlayHint', event.buf) then
-        map('<leader>th', function() vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled { bufnr = event.buf }) end, '[T]oggle Inlay [H]ints')
+	local toggle_inlay_hints = function() vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled { bufnr = event.buf }) end
+        map('<leader>th', toggle_inlay_hints, '[T]oggle Inlay [H]ints')
       end
     end,
   })
@@ -148,6 +149,9 @@
       settings = {
         Lua = {
           format = { enable = false }, -- Disable formatting (formatting is done by stylua)
+          diagnostics = {
+	    globals = { "love" }, -- disable love2d warnings
+	  },
         },
       },
     },
