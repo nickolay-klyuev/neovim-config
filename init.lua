@@ -32,6 +32,29 @@ vim.pack.add({
 })
 require("lualine").setup{}
 
+-- modicator
+vim.pack.add({
+	'https://github.com/mawkler/modicator.nvim',
+	-- theme dependencies
+	'https://github.com/rebelot/kanagawa.nvim'
+})
+require('modicator').setup()
+
+-- cursor animations
+vim.pack.add({
+	"https://github.com/sphamba/smear-cursor.nvim",
+})
+
+require('smear_cursor').setup({
+  -- Your options
+})
+
+-- undo/yank animations
+vim.pack.add({
+	'https://github.com/rachartier/tiny-glimmer.nvim'
+})
+require("tiny-glimmer").setup()
+
 -- lsp
 --require 'lsp'
 

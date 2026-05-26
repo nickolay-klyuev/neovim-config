@@ -31,4 +31,4 @@ vim.keymap.set('n', 'x', '"_x', opts)
 vim.keymap.set('v', 'p', '"_dP', opts)
 
 -- neotree toggle
-vim.keymap.set('n', '<leader>t', ':Neotree toggle position=left<CR>', opts)
+vim.keymap.set('n', '<leader>t', ':Neotree toggle position=right<CR>', opts)

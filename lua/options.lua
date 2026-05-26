@@ -6,6 +6,12 @@ vim.opt.expandtab = false
 vim.wo.number = true -- show line number (default false)
 vim.o.relativenumber = true
 
+-- for modicator
+vim.o.termguicolors = true
+vim.o.cursorline = true
+vim.o.number = true
+-- for modicator
+
 vim.o.clipboard = 'unnamedplus' -- sync clipboard with os
 
 -- disable new line comments
